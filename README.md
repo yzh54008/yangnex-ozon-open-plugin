@@ -1,8 +1,8 @@
 # YangNex Ozon 数据与利润面板（开源版 v3）
 
-基于 YangNex 原版浏览器插件的**最小改动开源版**：保留原版右侧固定侧边栏 UI，不重写界面。由 [Yangnex](https://yangnex.com) 开源，完整选品、精铺与 AI 自动化工具见官网：**[https://yangnex.com](https://yangnex.com)**，咨询微信：**YZH54007**
+基于 YangNex 原版浏览器插件的**最小改动开源版**：保留原版右侧固定侧边栏 UI，不重写界面。由 [Yangnex](https://yangnex.com) 开源，完整选品、精铺与 AI 自动化工具见官网：**https://yangnex.com**，咨询微信：**YZH54007**
 
-> **开源免费**，MIT 协议。下载：[GitHub Releases 最新版](https://github.com/yzh54008/yangnex-ozon-open-plugin/releases/latest)（下载 `yangnex.com-开源插件-v3.zip` 解压后开发者模式加载）。觉得有用请点右上角 **Star** ⭐ 支持一下，下载不会自动加星哦。
+> **开源免费，仅供个人使用，禁止商业用途**（见下方许可说明）。下载：[GitHub Releases 最新版](https://github.com/yzh54008/yangnex-ozon-open-plugin/releases/latest)（下载 `yangnex.com-开源插件-v3.zip` 解压后开发者模式加载）。觉得有用请点右上角 **Star** ⭐ 支持一下，下载不会自动加星哦。
 
 ## 界面截图
 
@@ -37,7 +37,7 @@
 
 ## 说明
 
-- **搜货源/匹配规格/解析采购链接**按钮保留原 UI，点击弹框提示到 yangnex.com 购买完整版；开源版不执行图搜/详情解析，采购成本请手动填写。想在此基础上接自己的 API/图搜，欢迎 fork（MIT）。
+- **搜货源/匹配规格/解析采购链接**按钮保留原 UI，点击弹框提示到 yangnex.com 购买完整版；开源版不执行图搜/详情解析，采购成本请手动填写。想在此基础上接自己的 API/图搜，欢迎个人 fork 自用改造（禁止商业用途）。
 - 数据来自你自己登录的卖家后台（what_to_sell 等未公开接口，非官方开放 API），平台改版/风控可能失效；请遵守平台规则，勿高频批量抓取。
 - 计算费率/运费为原版估算口径，请按你的物流合同与平台现行费率核对后再定价。
 - 本插件不提供商品级关键词权重数据。
@@ -59,4 +59,12 @@
 
 ## 许可证
 
-[MIT](LICENSE) © YangNex — https://yangnex.com
+© YangNex — https://yangnex.com
+
+## 许可说明（重要）
+
+本项目以源码公开形式提供，**仅供个人学习、研究与个人自用，禁止用于商业用途**。未经 YangNex 书面授权，任何个人或组织不得将本项目（包括全部或部分源码、界面、功能实现）用于收费销售、付费会员/订阅、打包进商业产品或 ERP 对外服务、商业引流变现等商业目的。
+
+本插件的 **UI 设计、版面排版、视觉样式、图标与品牌标识（YangNex 名称与 Logo）均为 YangNex 的知识产权**。即使修改源码，也不得在商业产品或公开分发版本中沿用与本插件相同或高度近似的 UI 版式与设计；未经授权使用相同版式/设计进行商业推广或销售，涉嫌侵犯著作权与不正当竞争，YangNex 保留追究法律责任的权利。
+
+个人非商业分享请保留出处（https://yangnex.com），不得删除版权与品牌标识后冒充自有产品发布。完整条款见 [LICENSE](LICENSE)。商业授权与官方完整版咨询：https://yangnex.com ，微信 YZH54007。
