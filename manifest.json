@@ -1,0 +1,63 @@
+{
+  "manifest_version": 3,
+  "name": "YangNex Ozon 数据与利润面板（开源版）",
+  "version": "0.3.0",
+  "description": "开源版：看Ozon商品数据、算运费利润，重量尺寸需手动填写。官方完整版自动填写重量尺寸，可精铺上架：yangnex.com，微信YZH54007",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.ozon.ru/*",
+    "https://seller.ozon.ru/*",
+    "https://seller.ozonru.cn/*",
+    "https://seller.lotmi-market.com/*",
+    "https://seller.lotmi.cn/*",
+    "https://translate.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "action": {
+    "default_title": "YangNex 开源版",
+    "default_popup": "src/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://seller.ozon.ru/*",
+        "https://seller.ozonru.cn/*",
+        "https://seller.lotmi-market.com/*",
+        "https://seller.lotmi.cn/*"
+      ],
+      "js": [
+        "src/content/ozon-seller.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "https://www.ozon.ru/*"
+      ],
+      "js": [
+        "src/content/fee-model.js",
+        "src/content/ozon-commission-rates.js",
+        "src/content/ozon-core.js",
+        "src/content/image-source-modal.js",
+        "src/content/ozon-pdp-translate.js",
+        "src/content/ozon-pdp-panel.js",
+        "src/content/ozon-list-cards.js",
+        "src/content/ozon-collect.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
