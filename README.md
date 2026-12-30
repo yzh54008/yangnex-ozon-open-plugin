@@ -1,6 +1,6 @@
 # YangNex Ozon 数据与利润面板（开源版 v3）
 
-基于 YangNex 原版浏览器插件的**最小改动开源版**：保留原版右侧固定侧边栏 UI，不重写界面。由 [Yangnex](https://yangnex.com) 开源，完整选品、精铺与 AI 自动化工具见官网：**https://yangnex.com**，咨询微信：**YZH54007**
+基于 YangNex 原版浏览器插件的**最小改动开源版**：保留原版右侧固定侧边栏 UI，不重写界面。由 [Yangnex](https://yangnex.com) 开源，完整选品、精铺与 AI 自动化工具见官网：**[https://yangnex.com](https://yangnex.com)**，咨询微信：**YZH54007**
 
 > **开源免费**，MIT 协议。下载：[GitHub Releases 最新版](https://github.com/yzh54008/yangnex-ozon-open-plugin/releases/latest)（下载 `yangnex.com-开源插件-v3.zip` 解压后开发者模式加载）。觉得有用请点右上角 **Star** ⭐ 支持一下，下载不会自动加星哦。
 
